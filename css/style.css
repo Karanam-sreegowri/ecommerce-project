@@ -1,0 +1,30 @@
+
+.header {
+    display:flex;
+    background-color: rgb(49, 207, 207);
+    color: rgb(40, 3, 88);
+    text-align: center;
+ }
+.nav{
+    display:grid;
+    background-color: ivory;
+    color:blueviolet;
+    justify-content:center;
+    font-weight:bolder;
+    text-decoration:none;
+}
+.main{
+    display:grid;
+    background-color: ashblue;
+    color: pink;
+}
+.footer{
+    background-color:antiquewhite;
+    color:chocolate;
+    position:fixed;
+    bottom:0;
+    justify-content:center;
+    display:flex;
+    width:100%;
+}
+       
